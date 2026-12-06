@@ -76,21 +76,6 @@ export const featuredProjects = [
     github: "https://github.com/Mmeghna10/travel-by-chance",
   },
   {
-    title: "LiveRAG",
-    kind: "Secure AI assistant · MCA dissertation",
-    status: "In progress",
-    image: "/projects/liverag.png",
-    url: "LiveRAG · chat with cited answers",
-    summary: "RAG chatbot over company records that gives cited answers and respects document permissions.",
-    points: [
-      "Hybrid vector + full-text search with a reranker",
-      "Permission filter inside SQL: 0 leaks for 20 users in 5 groups",
-      "100% of citations verified, safe fallback below a 0.1 score",
-    ],
-    tags: ["Python", "FastAPI", "PostgreSQL", "pgvector", "Ollama"],
-    github: "https://github.com/Mmeghna10/liverag",
-  },
-  {
     title: "CareerScript",
     kind: "Resume builder",
     status: "Live",

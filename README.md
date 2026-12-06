@@ -8,7 +8,7 @@ no tracking.
 ## Sections
 
 - **Intro**: role, short summary and links
-- **Selected work**: LiveRAG, TravelByChance, PlacementHub, Recap, CareerScript, GenePrivAI, plus smaller projects
+- **Selected work**: PlacementHub, TravelByChance, CareerScript, Recap, GenePrivAI, plus smaller projects
 - **Skills**: languages, backend, frontend, databases, DevOps, AI/ML
 - **Education**: MCA (VIT Vellore), BCA, certifications
 - **Contact**: a message form that emails me, plus email, LinkedIn, GitHub and resume links
