@@ -108,7 +108,7 @@ const Intro = () => (
 
       <aside className="profile-card enter" style={{ "--d": "250ms" }} aria-label="At a glance">
         <div className="profile-top">
-          <span className="avatar">MR</span>
+          <span className="avatar">M</span>
           <div>
             <strong>{profile.name}</strong>
             <span>{profile.role}</span>

@@ -1,6 +1,6 @@
-# Meghna Rajput · Portfolio
+# Meghna · Portfolio
 
-Personal portfolio of **Meghna Rajput**, MCA @ VIT Vellore, backend & full-stack developer.
+Personal portfolio of **Meghna**, MCA @ VIT Vellore, backend & full-stack developer.
 
 Built with **React 19 + Vite** and plain CSS. Responsive, with real project screenshots, and
 no tracking.

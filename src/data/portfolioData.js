@@ -1,7 +1,7 @@
 // All portfolio content lives here. Edit this file to update the site.
 
 export const profile = {
-  name: "Meghna Rajput",
+  name: "Meghna",
   role: "Backend & Full-Stack Developer",
   location: "Vellore, India · Open to relocation",
   email: "mmeghna1018@gmail.com",

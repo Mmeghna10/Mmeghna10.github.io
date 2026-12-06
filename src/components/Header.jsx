@@ -17,7 +17,7 @@ const Header = () => {
     <header className={`site-header ${scrolled || open ? "is-scrolled" : ""}`}>
       <div className="wrap header-inner">
         <a href="#top" className="brand" onClick={() => setOpen(false)}>
-          <span className="brand-mark">MR</span>
+          <span className="brand-mark">M</span>
           <span>{profile.name}</span>
         </a>
 
