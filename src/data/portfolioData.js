@@ -12,9 +12,9 @@ export const profile = {
 };
 
 // Contact form delivery (FormSubmit, no account needed).
-// The first message sent triggers a one-time activation email to this address;
-// click "Activate" in it and every later message arrives normally.
-export const contactFormEndpoint = `https://formsubmit.co/ajax/${profile.email}`;
+// FormSubmit form ID for mmeghna1018@gmail.com (activated). Using the ID instead of
+// the address keeps the email out of the page source.
+export const contactFormEndpoint = "https://formsubmit.co/ajax/c727c695531988c256dad458ef16d367";
 
 // Words that rotate in the hero headline.
 export const heroRoles = ["reliable backends", "scalable REST APIs", "full-stack web apps", "AI-powered tools"];
