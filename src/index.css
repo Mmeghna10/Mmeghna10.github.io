@@ -961,6 +961,12 @@ button {
 .form-error a {
   text-decoration: underline;
 }
+.form-note {
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: -4px;
+}
 .form-done {
   justify-items: center;
   text-align: center;

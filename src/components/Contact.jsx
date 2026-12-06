@@ -29,10 +29,14 @@ const Contact = () => {
         }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === "false" || data.success === false) throw new Error();
+      if (!res.ok || data.success === "false" || data.success === false) {
+        throw new Error(data.message || `HTTP ${res.status}`);
+      }
       setStatus("sent");
       setForm(empty);
-    } catch {
+    } catch (err) {
+      // The service's own reason (e.g. "This form needs Activation") shows in the browser console.
+      console.warn("Contact form not delivered:", err.message);
       setStatus("error");
     }
   };
@@ -125,6 +129,11 @@ const Contact = () => {
               <button type="submit" className="btn btn-primary btn-block" disabled={status === "sending"}>
                 {status === "sending" ? "Sending…" : "Send message"}
               </button>
+              {status === "sending" && (
+                <p className="form-note" role="status">
+                  This can take up to a minute. Please keep this page open.
+                </p>
+              )}
             </form>
           )}
         </div>
