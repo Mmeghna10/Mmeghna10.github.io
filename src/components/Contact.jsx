@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { contactFormEndpoint, profile } from "../data/portfolioData";
+import { contactFormEndpoint, contactFormKey, profile } from "../data/portfolioData";
 import { Check, Download, GithubIcon, LinkedinIcon, Mail } from "./Icons";
 
 const empty = { name: "", email: "", company: "", message: "" };
@@ -18,24 +18,24 @@ const Contact = () => {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
+          access_key: contactFormKey,
+          subject: `Portfolio message from ${form.name}`,
+          from_name: "Meghna's portfolio",
           name: form.name,
           email: form.email,
           company: form.company || "Not given",
           message: form.message,
-          _subject: `Portfolio message from ${form.name}`,
-          _replyto: form.email,
-          _template: "table",
-          _honey: e.target.elements._honey.value,
+          botcheck: e.target.elements.botcheck.checked,
         }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success === "false" || data.success === false) {
-        throw new Error(data.message || `HTTP ${res.status}`);
+        throw new Error(data.message || data.body?.message || `HTTP ${res.status}`);
       }
       setStatus("sent");
       setForm(empty);
     } catch (err) {
-      // The service's own reason (e.g. "This form needs Activation") shows in the browser console.
+      // The service's own reason shows in the browser console.
       console.warn("Contact form not delivered:", err.message);
       setStatus("error");
     }
@@ -117,7 +117,7 @@ const Contact = () => {
                 <textarea name="message" rows="5" value={form.message} onChange={update} required />
               </label>
               {/* Hidden field that only bots fill in */}
-              <input type="text" name="_honey" className="honey" tabIndex="-1" autoComplete="off" />
+              <input type="checkbox" name="botcheck" className="honey" tabIndex="-1" autoComplete="off" />
 
               {status === "error" && (
                 <p className="form-error" role="alert">
@@ -131,7 +131,7 @@ const Contact = () => {
               </button>
               {status === "sending" && (
                 <p className="form-note" role="status">
-                  This can take up to a minute. Please keep this page open.
+                  This can take a few seconds. Please keep this page open.
                 </p>
               )}
             </form>

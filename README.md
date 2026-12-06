@@ -18,9 +18,9 @@ no tracking.
 All text, links and projects live in one file: [`src/data/portfolioData.js`](src/data/portfolioData.js).
 Replace `public/resume.pdf` to update the downloadable resume.
 
-**Contact form:** messages are delivered to mmeghna1018@gmail.com through FormSubmit (no account
-or backend needed). The form posts to the activated FormSubmit ID set in `contactFormEndpoint`.
-FormSubmit can take up to a minute to reply, and its emails may land in Spam at first.
+**Contact form:** messages are delivered to mmeghna1018@gmail.com through Web3Forms (no backend
+needed). The public access key is `contactFormKey` in `src/data/portfolioData.js`. Replying to a
+message in Gmail goes to the visitor's email.
 
 **Colour theme:** lavender and white by default. For teal blue and white, change `<html lang="en">` in
 `index.html` to `<html lang="en" data-theme="teal">`.

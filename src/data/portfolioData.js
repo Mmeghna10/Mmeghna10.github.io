@@ -11,10 +11,10 @@ export const profile = {
   resume: "/resume.pdf",
 };
 
-// Contact form delivery (FormSubmit, no account needed).
-// FormSubmit form ID for mmeghna1018@gmail.com (activated). Using the ID instead of
-// the address keeps the email out of the page source.
-export const contactFormEndpoint = "https://formsubmit.co/ajax/c727c695531988c256dad458ef16d367";
+// Contact form delivery through Web3Forms. Messages go to mmeghna1018@gmail.com.
+// The access key is public by design (it can only send mail to that inbox).
+export const contactFormEndpoint = "https://api.web3forms.com/submit";
+export const contactFormKey = "26113870-5ca8-4703-91d9-c8c443a48574";
 
 // Words that rotate in the hero headline.
 export const heroRoles = ["reliable backends", "scalable REST APIs", "full-stack web apps", "AI-powered tools"];
