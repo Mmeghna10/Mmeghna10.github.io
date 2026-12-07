@@ -22,8 +22,8 @@ Replace `public/resume.pdf` to update the downloadable resume.
 needed). The public access key is `contactFormKey` in `src/data/portfolioData.js`. Replying to a
 message in Gmail goes to the visitor's email.
 
-**Colour theme:** lavender and white by default. For teal blue and white, change `<html lang="en">` in
-`index.html` to `<html lang="en" data-theme="teal">`.
+**Colour theme:** buttery yellow and white, set by `data-theme="butter"` on `<html>` in `index.html`.
+Change it to `data-theme="teal"` for teal blue, or remove the attribute for lavender.
 
 ## Run locally
 
